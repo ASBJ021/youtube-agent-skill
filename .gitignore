@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.DS_Store
+voice.md
+videos.csv
+titles.txt
+script.txt
+short.txt
+description.txt
+draft.txt
+clean.txt
+drafts/
+approved/
+transcripts/

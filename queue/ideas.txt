@@ -1,0 +1,5 @@
+# One idea per line:  idea | target minutes (optional) | words per minute (optional)
+# Lines starting with # are ignored. Be specific about the promise and the proof you have.
+# Example lines (replace with your own):
+# My simulator was perfect but the real arm failed in 3 seconds; randomizing friction, mass and latency fixed it | 12 | 150
+# I hand-checked a famous robot benchmark and found leaked test objects | 10

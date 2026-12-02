@@ -1,0 +1,7 @@
+{
+  "name": "youtube-agent-skill",
+  "version": "0.1.0",
+  "description": "Ten Claude skills for YouTube: titles and thumbnails, scripts, descriptions and chapters, Shorts, channel positioning, comment replies, content planning, humanizing, repurposing, and analytics post-mortems. Skills write; you publish.",
+  "license": "MIT",
+  "keywords": ["youtube", "content", "scripts", "shorts", "creator", "agent-skill"]
+}

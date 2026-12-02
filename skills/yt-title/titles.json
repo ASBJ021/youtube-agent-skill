@@ -1,0 +1,16 @@
+{
+  "_note": "Title formulas for YouTube. 'match' is a case-insensitive regex tested against a title. Used by titlescore.py and yt-audit/audit.py.",
+  "formulas": [
+    {"id": "how_to_result", "name": "How to + result", "match": "^how (to|i|we)\\b", "template": "How to {achieve result} (without {usual pain})"},
+    {"id": "number_list", "name": "Number list", "match": "^\\d+\\s+\\w+|\\b\\d+\\s+(ways|tips|mistakes|things|lessons|tools|steps|reasons|rules|secrets)\\b", "template": "{N} {things} {audience} gets wrong about {topic}"},
+    {"id": "i_tried", "name": "I tried / experiment", "match": "\\bi (tried|tested|spent|built|made|used|quit|learned|bought|ate|lived)\\b", "template": "I {did X} for {time}. Here's what happened"},
+    {"id": "question", "name": "Direct question", "match": "\\?\\s*$", "template": "Is {popular thing} actually {surprising claim}?"},
+    {"id": "versus", "name": "Versus", "match": "\\b(vs\\.?|versus)\\b", "template": "{A} vs {B}: which one for {situation}?"},
+    {"id": "mistake", "name": "Mistake / warning", "match": "\\b(mistake|stop|never|avoid|wrong|don'?t|worst|regret)\\b", "template": "Stop doing {X}. Do this instead"},
+    {"id": "ultimate", "name": "Complete guide", "match": "\\b(complete|full|ultimate|beginner'?s?|masterclass|course|guide|tutorial|explained)\\b", "template": "{Topic} explained in {N} minutes"},
+    {"id": "story", "name": "Story / outcome", "match": "\\b(why|the (truth|story|real reason)|what (really )?happened|how .+ (failed|won|died|collapsed))\\b", "template": "What really happened to {subject}"},
+    {"id": "time_box", "name": "Time box", "match": "\\b(in \\d+\\s*(minutes?|mins?|hours?|days?|weeks?|months?|years?)|\\d+\\s*(minute|hour|day|week|month|year)s?\\b)", "template": "{Skill} in {time}: the exact plan"},
+    {"id": "year", "name": "Dated / current", "match": "\\b(20\\d\\d|latest|new|now)\\b", "template": "{Topic} in {year}: what changed"},
+    {"id": "secret", "name": "Hidden knowledge", "match": "\\b(secret|nobody|no one|hidden|truth|they don'?t)\\b", "template": "What nobody tells you about {topic}"}
+  ]
+}
